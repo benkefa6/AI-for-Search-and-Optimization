@@ -1,5 +1,5 @@
 # AIOD – AI for Search & Optimisation
-## UWE Bristol UFCE11-15-M Practical Skill Assessment (2026/27)
+## UWE Bristol UFCEL1-15-M Practical Skill Assessment (2026/27)
 
 Portfolio implementing and comparing **Tabu Search** (Stage 1) and a **Genetic Algorithm** (Stage 2) on the Travelling Salesman Problem (TSP).
 
